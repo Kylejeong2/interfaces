@@ -78,11 +78,6 @@ export const artifacts: Array<Artifact> = [
         url: 'https://www.apple.com/newsroom/2011/10/04Apple-Launches-iPhone-4S-iOS-5-iCloud/',
         kind: 'source',
       },
-      {
-        label: 'Watch the Siri introduction',
-        url: 'https://www.youtube.com/watch?v=rNsrl86inpo',
-        kind: 'watch',
-      },
     ],
   },
   {
@@ -149,11 +144,6 @@ export const artifacts: Array<Artifact> = [
     imageAlt: 'The team behind Amazon Alexa with early Echo devices',
     sources: [
       {
-        label: 'Introducing Amazon Echo',
-        url: 'https://www.youtube.com/watch?v=KkOCeAtKHIc',
-        kind: 'watch',
-      },
-      {
         label: 'Amazon Echo announcement',
         url: 'https://www.aboutamazon.com/news/devices/seven-women-behind-alexa',
         kind: 'source',
@@ -188,8 +178,8 @@ export const artifacts: Array<Artifact> = [
         kind: 'source',
       },
       {
-        label: 'Google Photos launch film',
-        url: 'https://www.youtube.com/watch?v=ydBjsZnHrwM',
+        label: 'Google Photos at Google I/O 2015',
+        url: 'https://www.youtube.com/watch?v=7V-fIGMDsmE',
         kind: 'watch',
       },
     ],
@@ -226,11 +216,6 @@ export const artifacts: Array<Artifact> = [
         url: 'https://prisma-ai.com/',
         kind: 'source',
       },
-      {
-        label: 'Prisma demonstration',
-        url: 'https://www.youtube.com/watch?v=0Y2JzUYsP2s',
-        kind: 'watch',
-      },
     ],
   },
   {
@@ -261,7 +246,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Google I/O introduction',
-        url: 'https://www.youtube.com/watch?v=T8AVN8B3hX8',
+        url: 'https://www.youtube.com/watch?v=862r3XS2YB0',
         kind: 'watch',
       },
     ],
@@ -294,7 +279,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Google I/O Lens demo',
-        url: 'https://www.youtube.com/watch?v=7Wlkv_BVQ5E',
+        url: 'https://www.youtube.com/watch?v=Y2VF8tmLFHw',
         kind: 'watch',
       },
     ],
@@ -362,7 +347,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Smart Compose at Google I/O',
-        url: 'https://www.youtube.com/watch?v=9l4EMX-VZgU',
+        url: 'https://www.youtube.com/watch?v=ogfYd705cRs',
         kind: 'watch',
       },
     ],
@@ -431,7 +416,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'GitHub Copilot demo',
-        url: 'https://www.youtube.com/watch?v=iqXnuaZaKxs',
+        url: 'https://www.youtube.com/watch?v=St2CMvK4hK0',
         kind: 'watch',
       },
     ],
@@ -611,7 +596,7 @@ export const artifacts: Array<Artifact> = [
     sources: [
       {
         label: 'Reinventing search with AI',
-        url: 'https://news.microsoft.com/source/features/ai/behind-the-scenes-how-the-new-bing-came-to-be/',
+        url: 'https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/',
         kind: 'source',
       },
       {
@@ -838,7 +823,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Claude Artifacts demo',
-        url: 'https://www.youtube.com/watch?v=k38bAp7GmAQ',
+        url: 'https://www.youtube.com/watch?v=vUdNaAAc4FY',
         kind: 'watch',
       },
     ],
@@ -872,7 +857,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Gemini Live demonstration',
-        url: 'https://www.youtube.com/watch?v=N4rB7vXYU7k',
+        url: 'https://www.youtube.com/watch?v=N_y2tP9of8A',
         kind: 'watch',
       },
     ],
@@ -945,7 +930,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Canvas demonstration',
-        url: 'https://www.youtube.com/watch?v=q-qn5N0xWRw',
+        url: 'https://www.youtube.com/watch?v=Ks1C-5p04PY',
         kind: 'watch',
       },
     ],
@@ -1014,7 +999,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Operator research preview',
-        url: 'https://www.youtube.com/watch?v=ObutCFdjQYU',
+        url: 'https://www.youtube.com/watch?v=CSE77wAdDLg',
         kind: 'watch',
       },
     ],
@@ -1047,7 +1032,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Deep research demonstration',
-        url: 'https://www.youtube.com/watch?v=jVj6Ryp-DYg',
+        url: 'https://www.youtube.com/watch?v=YkCDVn3_wiw',
         kind: 'watch',
       },
     ],
@@ -1120,7 +1105,7 @@ export const artifacts: Array<Artifact> = [
       },
       {
         label: 'Image generation launch demo',
-        url: 'https://www.youtube.com/watch?v=2fDPCxK8G2I',
+        url: 'https://www.youtube.com/watch?v=E9RN8jX--uc',
         kind: 'watch',
       },
     ],
